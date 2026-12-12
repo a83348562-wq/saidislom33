@@ -1,0 +1,5 @@
+@media (max-width:800px),(pointer:coarse){
+#touch{display:block}#joy{position:absolute;left:12px;bottom:120px;width:120px;height:120px;border-radius:50%;background:#fff3;touch-action:none}
+#joy i{position:absolute;left:38px;top:38px;width:44px;height:44px;border-radius:50%;background:var(--cy)}
+#radar{width:100px;height:100px;bottom:130px}#bar button{padding:6px 9px;font-size:12px}#top{font-size:11px}#wheel{display:none!important}}
+@media (prefers-reduced-motion:reduce){.boat{animation:none;left:45%}}

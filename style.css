@@ -1,0 +1,27 @@
+:root{--navy:#06172e;--sea:#0e5a8a;--cy:#37d6e6;--gold:#e8bd63;--w:#f4faff}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+body{overflow:hidden;background:var(--navy);color:var(--w);font:15px/1.5 "Trebuchet MS",system-ui,sans-serif;user-select:none}
+#gl{position:fixed;inset:0;touch-action:none}
+button,select,input{font:inherit;color:var(--w);background:#0b2a4d;border:1px solid var(--gold);border-radius:20px;padding:7px 15px;cursor:pointer;transition:background .2s,transform .1s}
+button:hover,button:focus-visible{background:var(--sea)}button:active{transform:scale(.95)}
+#load{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(#06172e,#1a5f8f 60%,#f3b56b);overflow:hidden;text-align:center}
+h1{font:clamp(24px,5vw,56px)/1.2 Georgia,serif}h1 small{display:block;color:var(--gold);font-size:.55em;letter-spacing:.3em}
+.boat{position:absolute;bottom:12%;left:-90px;font-size:70px;animation:sail 7s linear infinite}
+.sea{position:absolute;bottom:0;width:100%;height:12%;background:#0a4470}
+@keyframes sail{50%{transform:translateY(-10px) rotate(3deg)}to{left:100%}}
+.bar{width:min(400px,80%);height:8px;background:#0006;border-radius:4px}.bar i{display:block;width:0;height:100%;background:var(--gold)}
+#ui{position:fixed;inset:0;overflow:auto;padding:4vh 4vw;background:linear-gradient(90deg,#06172ef0,#06172e66 65%,#0000)}
+.panel{max-width:720px}.panel h2{font-family:Georgia,serif;color:var(--gold);margin-bottom:10px}
+.menu{display:flex;flex-direction:column;gap:7px;max-width:270px;margin-top:18px}.menu button{text-align:left}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:10px 0}
+.card{background:#0b2a4de8;border-top:3px solid var(--gold);border-radius:8px;padding:10px}.card button{margin:6px 3px 0 0;padding:3px 10px}
+label{display:block;margin:9px 0}#map{width:100%;border-radius:8px;background:var(--sea)}
+#hud{position:fixed;inset:0;pointer-events:none}#hud button,#joy{pointer-events:auto}
+#top{position:absolute;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:4px}#top span{background:#06172ecc;border-radius:6px;padding:3px 9px}#top b{color:var(--cy)}
+#radar{position:absolute;right:10px;bottom:70px;border-radius:50%;background:#031d24cc;border:2px solid var(--cy)}
+#bar{position:absolute;bottom:8px;width:100%;display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+#wheel{position:absolute;left:50%;bottom:50px;margin-left:-60px;width:120px;text-align:center;font-size:110px;line-height:120px;color:var(--gold);display:none}
+.bridge #wheel{display:block}.bridge:before{content:"";position:absolute;inset:0;border:16px solid #1b130c;border-bottom-width:16vh}
+#alarm{position:absolute;top:30%;left:50%;transform:translateX(-50%);background:#b3261e;font-size:18px}
+#toast{position:fixed;top:18%;width:100%;text-align:center;font-size:20px;color:var(--gold);text-shadow:0 2px 4px #000;pointer-events:none;z-index:8}
+#touch{display:none}
